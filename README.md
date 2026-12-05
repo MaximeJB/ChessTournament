@@ -36,15 +36,15 @@ Suivez les instructions du menu principal pour naviguer dans l'application.
 ## Structure des données
 
 Le programme utilise des fichiers JSON pour stocker les données :
-- `data/players.json` : Base de données des joueurs
-- `data/tournaments/` : Dossier contenant les fichiers de tournois
+- `Players.json` : Base de données des joueurs
+- `tournaments/` : Dossier contenant les fichiers de tournois
 
 ## Génération du rapport flake8
 
 
 ```
 pip install flake8 flake8-html
-flake8 --format=html --htmldir=flake8_rapport --max-line-length=119
+flake8 --format=html --htmldir=flake8_rapport --max-line-length=119 --exclude=venv
 ```
 
 ## Structure du code
